@@ -1,42 +1,59 @@
-# Menaxhimi i Dyqanit
+Smart Store Manager – C++
+1. Përshkrimi i projektit
+Smart Store Manager është një aplikacion për menaxhimin e një dyqani, i zhvilluar në gjuhën programuese C++. Aplikacioni mundëson menaxhimin e produkteve, stokut, shitjeve dhe gjenerimin e raporteve përmes një ndërfaqeje në terminal.
 
-Ky eshte nje program ne C++ qe ndihmon ne menaxhimin e produkteve, stokut dhe shitjeve ne nje dyqan. Programi perdoret nga terminali dhe i ruan te dhenat ne fajlla, keshtu qe informacioni nuk humbet kur programi mbyllet.
-
-## Mundesite kryesore
-
-- Shtimi, shfaqja, kerkimi, ndryshimi dhe fshirja e produkteve
-- Shtimi i sasise ne stok
-- Regjistrimi i shitjeve dhe zbritja automatike e sasise nga stoku
-- Kontrolli qe te mos shiten me shume produkte sesa ka ne dispozicion
-- Shfaqja e produkteve me stok te ulet
-- Permbledhja e shitjeve dhe e te ardhurave
-- Eksportimi i raporteve ne formatin CSV
-- Ruajtja automatike e te dhenave ne fajlla tekstual
-
-## Kerkesat
-
+Të dhënat ruhen në skedarë lokalë për të mundësuar ruajtjen dhe përdorimin e tyre edhe pas mbylljes së programit.
+2. Funksionalitetet kryesore
+2.1 Menaxhimi i produkteve
+- Shtimi i produkteve të reja.
+- Shfaqja e produkteve.
+- Kërkimi i produkteve.
+- Përditësimi i informacioneve.
+- Fshirja e produkteve.
+- Përditësimi i stokut.
+2.2 Menaxhimi i shitjeve
+- Regjistrimi i shitjeve.
+- Përditësimi i stokut pas shitjes.
+- Kontrollimi i sasisë së produkteve.
+- Llogaritja e vlerës totale të shitjeve.
+2.3 Menaxhimi i inventarit
+- Kontrollimi i stokut.
+- Identifikimi i produkteve me sasi të ulët.
+- Ruajtja dhe përditësimi i të dhënave.
+2.4 Gjenerimi i raporteve
+- Gjenerimi i raporteve të produkteve në formatin CSV.
+- Gjenerimi i raporteve të shitjeve në formatin CSV.
+- Përmbledhja e shitjeve dhe të ardhurave.
+3. Struktura e projektit
+- data/
+- include/
+- reports/
+- src/
+- README.md
+- SmartStore.exe
+4. Teknologjitë e përdorura
+- C++
+- C++ Standard Library
+- Git
+- GitHub
+- CSV
+- File Handling
+5. Kërkesat për ekzekutim
 - Windows
-- MSYS2 UCRT64 me GCC
-- Kompilues qe mbeshtet C++17
+- GCC ose MinGW
+- Kompilues që mbështet C++17
+- Terminali i Windows-it
+6. Kompilimi i programit
+Për kompilimin e programit përdoret komanda:
 
-## Kompilimi
-
-Hap terminalin ne folderin e projektit dhe ekzekuto komanden:
-
-```powershell
 g++ -std=c++17 -Wall -Wextra -pedantic -Iinclude src/main.cpp src/Store.cpp -o store.exe
-```
-
-## Nisja e programit
-
-```powershell
+7. Ekzekutimi i programit
 .\store.exe
-```
-
-## Fajllat e te dhenave
-
-- `data/products.txt` ruan informacionet per produktet.
-- `data/sales.txt` ruan shitjet e perfunduara.
-- `reports/` ruan raportet e eksportuara ne formatin CSV.
-
-Ne fajllat e te dhenave perdoret shenja `|` per ndarjen e fushave. Per kete arsye, kjo shenje nuk duhet te perdoret ne emrat ose kategorite e produkteve.
+8. Ruajtja e të dhënave
+- data/products.txt – Të dhënat e produkteve.
+- data/sales.txt – Të dhënat e shitjeve.
+- reports/ – Raportet e gjeneruara.
+9. Menaxhimi i projektit
+Projekti menaxhohet përmes Git dhe GitHub. Përdoren degë të ndara për organizimin e zhvillimit, Commit-e për ruajtjen e ndryshimeve dhe Pull Requests për shqyrtimin dhe bashkimin e tyre në degën kryesore main.
+10. Përfundim
+Smart Store Manager përfaqëson një zgjidhje praktike për menaxhimin e një dyqani. Përmes këtij projekti zbatohen njohuritë në programimin C++, menaxhimin e skedarëve dhe kontrollin e versioneve të kodit.
