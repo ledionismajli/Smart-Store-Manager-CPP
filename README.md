@@ -89,4 +89,4 @@ Projekti menaxhohet përmes Git dhe GitHub. Përdoren degë të ndara për organ
 
 ## 10. Përfundim
 
-Smart Store Manager përfaqëson një zgjidhje praktike për menaxhimin e një dyqani. Përmes këtij projekti zbatohen njohuritë në programimin C++, menaxhimin e skedarëve dhe kontrollin e versioneve të kodit.
+Smart Store Manager është një projekt që ofron një mënyrë praktike dhe efikase për menaxhimin e një dyqani. Përmes këtij projekti, zbatohen njohuritë e fituara në programimin me C++, menaxhimin e skedarëve dhe përdorimin e sistemeve për kontrollin e versioneve të kodit.
