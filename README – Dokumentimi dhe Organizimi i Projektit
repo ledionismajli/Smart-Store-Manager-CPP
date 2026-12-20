@@ -1,0 +1,93 @@
+# Dokumentimi dhe Organizimi i Projektit – Smart Store Manager
+
+## 1. Hyrje
+
+Kjo degë është krijuar për dokumentimin dhe organizimin e projektit Smart Store Manager – C++.
+
+Qëllimi i saj është të ofrojë informacione të qarta rreth strukturës së projektit, teknologjive të përdorura, mënyrës së kompilimit, ekzekutimit dhe organizimit të punës përmes Git dhe GitHub.
+
+## 2. Qëllimet e dokumentimit
+
+- Përshkrimi i qëllimit dhe funksionalitetit të projektit.
+- Shpjegimi i strukturës dhe organizimit të skedarëve.
+- Dokumentimi i teknologjive dhe mjeteve të përdorura.
+- Paraqitja e udhëzimeve për kompilimin dhe ekzekutimin.
+- Shpjegimi i mënyrës së menaxhimit të versioneve.
+- Organizimi i dokumentacionit për mirëmbajtjen e projektit.
+
+## 3. Struktura e projektit
+
+Projekti është organizuar në disa dosje dhe skedarë kryesorë:
+
+```text
+Smart-Store-Manager-CPP/
+│
+├── data/
+├── include/
+├── reports/
+├── src/
+├── README.md
+└── SmartStore.exe
+```
+
+### Përshkrimi i dosjeve
+
+- `data/` – Ruajtja e të dhënave të produkteve dhe shitjeve.
+- `include/` – Skedarët header të projektit.
+- `reports/` – Ruajtja e raporteve të gjeneruara.
+- `src/` – Skedarët burimorë të programit.
+- `README.md` – Dokumentacioni kryesor i projektit.
+- `SmartStore.exe` – Skedari ekzekutues i programit.
+
+## 4. Teknologjitë dhe mjetet e përdorura
+
+- C++17
+- C++ Standard Library
+- GCC / MinGW
+- Git
+- GitHub
+- CSV
+- File Handling
+
+## 5. Udhëzimet për kompilim dhe ekzekutim
+
+Për kompilimin e programit përdoret kompiluesi GCC me mbështetje për standardin C++17.
+
+```bash
+g++ -std=c++17 -Wall -Wextra -pedantic -Iinclude src/main.cpp src/Store.cpp -o store.exe
+```
+
+Pas kompilimit, programi ekzekutohet në terminalin e Windows-it përmes komandës:
+
+```powershell
+.\store.exe
+```
+
+## 6. Organizimi i degëve në GitHub
+
+Për organizimin e zhvillimit të projektit janë krijuar degë të veçanta:
+
+- `main` – Dega kryesore ku ruhet versioni i projektit.
+- `feature/products` – Dega për menaxhimin e produkteve.
+- `feature/sales` – Dega për menaxhimin e shitjeve.
+- `feature/reports` – Dega për gjenerimin e raporteve.
+- `feature/documentation` – Dega për dokumentimin dhe organizimin e projektit.
+
+## 7. Menaxhimi i versioneve dhe bashkëpunimi
+
+Git dhe GitHub përdoren për ruajtjen, organizimin dhe përcjelljen e ndryshimeve në projekt.
+
+Gjatë zhvillimit përdoren:
+
+- **Branches** – Për ndarjen dhe organizimin e pjesëve të projektit.
+- **Commits** – Për ruajtjen e ndryshimeve të realizuara.
+- **Pull Requests** – Për shqyrtimin e ndryshimeve para bashkimit të tyre.
+- **Merge** – Për bashkimin e ndryshimeve në degën kryesore `main`.
+
+## 8. Mirëmbajtja e dokumentacionit
+
+Dokumentacioni duhet të mbahet i qartë dhe i përditësuar, në mënyrë që të mundësojë kuptimin, përdorimin dhe mirëmbajtjen më të lehtë të projektit.
+
+## 9. Përfundim
+
+Dokumentimi dhe organizimi i projektit Smart Store Manager ndihmojnë në paraqitjen e qartë të strukturës, teknologjive dhe mënyrës së funksionimit të tij. Gjithashtu, përdorimi i Git dhe GitHub mundëson menaxhimin më të mirë të versioneve dhe organizimin e zhvillimit të projektit.
