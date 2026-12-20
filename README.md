@@ -96,6 +96,6 @@ Programi ofron mundësinë për:
 - Menaxhimin e stokut.
 - Organizimin e të dhënave të dyqanit.
 
-## 10. Përfundim
+## 11. Përfundim
 
 Ky projekt është realizuar në gjuhën C++ dhe përfshin konceptet bazë të programimit të orientuar në objekte.Smart Store Manager është një projekt që ofron një mënyrë praktike dhe efikase për menaxhimin e një dyqani. Përmes këtij projekti, zbatohen njohuritë e fituara në programimin me C++, menaxhimin e skedarëve dhe përdorimin e sistemeve për kontrollin e versioneve të kodit.
