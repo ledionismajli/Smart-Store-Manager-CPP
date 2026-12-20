@@ -85,7 +85,7 @@ Pas kompilimit, programi ekzekutohet me komandën:
 
 ## 9. Menaxhimi i projektit
 
-Projekti menaxhohet përmes Git dhe GitHub. Përdoren degë të ndara për organizimin e zhvillimit, commit-e për ruajtjen e ndryshimeve dhe Pull Requests për shqyrtimin dhe bashkimin e tyre në degën kryesore `main`.
+Projekti menaxhohet përmes Git dhe GitHub. Përdoren degë të veçanta për organizimin e zhvillimit, commit-e për ruajtjen e ndryshimeve dhe Pull Requests për shqyrtimin dhe bashkimin e tyre në degën kryesore `main`. 
 
 ## 10. Përfundim
 
