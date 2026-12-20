@@ -87,6 +87,15 @@ Pas kompilimit, programi ekzekutohet me komandën:
 
 Projekti menaxhohet përmes Git dhe GitHub. Përdoren degë të veçanta për organizimin e zhvillimit, commit-e për ruajtjen e ndryshimeve dhe Pull Requests për shqyrtimin dhe bashkimin e tyre në degën kryesore `main`. 
 
+## 10. Funksionalitetet e programit
+
+Programi ofron mundësinë për:
+
+- Shtimin e produkteve.
+- Shfaqjen e produkteve.
+- Menaxhimin e stokut.
+- Organizimin e të dhënave të dyqanit.
+
 ## 10. Përfundim
 
-Smart Store Manager është një projekt që ofron një mënyrë praktike dhe efikase për menaxhimin e një dyqani. Përmes këtij projekti, zbatohen njohuritë e fituara në programimin me C++, menaxhimin e skedarëve dhe përdorimin e sistemeve për kontrollin e versioneve të kodit.
+Ky projekt është realizuar në gjuhën C++ dhe përfshin konceptet bazë të programimit të orientuar në objekte.Smart Store Manager është një projekt që ofron një mënyrë praktike dhe efikase për menaxhimin e një dyqani. Përmes këtij projekti, zbatohen njohuritë e fituara në programimin me C++, menaxhimin e skedarëve dhe përdorimin e sistemeve për kontrollin e versioneve të kodit.
